@@ -252,7 +252,8 @@ a:hover { text-decoration: underline; }
 .ta-right { text-align: right; }
 
 .c-blue { color: var(--blue); }
-.c-red { color: #ff0000; }
+/* Merah Pasopati: sama dengan --color-pasopati di resources/css/app.css. */
+.c-red { color: #dc2626; }
 .c-orange { color: var(--orange); }
 .c-gold { color: var(--gold); }
 .c-white { color: var(--white); }

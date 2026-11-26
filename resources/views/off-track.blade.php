@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -566,7 +566,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126" defer></script>
 </body>
 </html>
 @endverbatim
