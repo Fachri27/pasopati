@@ -263,4 +263,25 @@
   });
 
   runScroll();
+
+  /* ------------------------------------------- Pasopati site menu */
+
+  var ppMenu = document.querySelector('[data-pp-menu]');
+  if (ppMenu) {
+    var ppOpenBtn = document.querySelector('[data-pp-open]');
+    var ppCloseBtn = ppMenu.querySelector('[data-pp-close]');
+    var ppOverlay = document.querySelector('[data-pp-overlay]');
+    var ppIsOpen = function () { return document.documentElement.classList.contains('pp-open'); };
+    var setPp = function (open) {
+      document.documentElement.classList.toggle('pp-open', open);
+      ppOpenBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      (open ? ppCloseBtn : ppOpenBtn).focus();
+    };
+    ppOpenBtn.addEventListener('click', function () { setPp(!ppIsOpen()); });
+    ppCloseBtn.addEventListener('click', function () { setPp(false); });
+    ppOverlay.addEventListener('click', function () { setPp(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && ppIsOpen()) setPp(false);
+    });
+  }
 })();

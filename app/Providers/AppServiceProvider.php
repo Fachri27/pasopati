@@ -56,6 +56,7 @@ class AppServiceProvider extends ServiceProvider
             'layouts.app',
             'layouts.deforestory',
             'pasopati.nav',
+            'front.components.navbar-offtrack',
         ], function ($view) {
             $yearPosts = Fellowship::with('translations')
                 ->where('status', 'active')
