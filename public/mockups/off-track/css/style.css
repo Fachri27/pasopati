@@ -1038,7 +1038,8 @@ html.pp-gone .has-pp-nav .nav-lang { opacity: 1; visibility: visible; transition
 
 /* Tombol yang berdampingan dalam satu baris (turun baris kalau sempit). */
 .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px; margin: 1.2em 0; }
-.btn-row .btn-wrap { margin: 0; }
+/* Spesifisitasnya harus mengalahkan margin paragraf isi (1em). */
+:is(.s-text, .tom-body, .sp-card, .tc-text) .btn-row p.btn-wrap { margin: 0; }
 
 /* ---------------------------------------------------- scroll to top */
 
