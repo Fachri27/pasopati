@@ -26,9 +26,9 @@
         </button>
       </form>
       <div class="pp-lang">
-        <a href="{{ route('off-track', ['locale' => 'en']) }}" lang="en" @class(['is-current' => ! $ppIsId]) @if (! $ppIsId) aria-current="true" @endif>EN</a>
+        <a href="{{ route('off-track', ['locale' => 'en']) }}" lang="en" data-lang-switch @class(['is-current' => ! $ppIsId]) @if (! $ppIsId) aria-current="true" @endif>EN</a>
         <span aria-hidden="true">|</span>
-        <a href="{{ route('off-track', ['locale' => 'id']) }}" lang="id" @class(['is-current' => $ppIsId]) @if ($ppIsId) aria-current="true" @endif>ID</a>
+        <a href="{{ route('off-track', ['locale' => 'id']) }}" lang="id" data-lang-switch @class(['is-current' => $ppIsId]) @if ($ppIsId) aria-current="true" @endif>ID</a>
         <a class="pp-forum" href="https://forum.pasopati.id/" target="_blank" rel="noopener">FORUM</a>
       </div>
       <button class="pp-burger" type="button" aria-label="{{ $ppIsId ? 'Buka menu situs' : 'Open site menu' }}" aria-expanded="false" aria-controls="pp-menu" data-pp-open>

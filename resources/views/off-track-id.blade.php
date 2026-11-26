@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126c">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126e">
 </head>
 <body class="has-pp-nav">
   <a class="skip-link" href="#main">Langsung ke konten utama</a>
@@ -33,6 +33,7 @@
         <li><a href="#chapter-5" data-nav="chapter-5">5. Cara Membuat yang Lebih Baik</a></li>
         <li><a href="#recommendations" data-nav="recommendations">Rekomendasi</a></li>
     </ul>
+    <div class="nav-lang" role="group" aria-label="Bahasa"><a href="/en/off-track" lang="en" hreflang="en" data-lang-switch>EN</a><span aria-hidden="true">|</span><a href="/id/off-track" lang="id" hreflang="id" data-lang-switch class="is-current" aria-current="true">ID</a></div>
   </nav>
   <main id="main">
 <header class="hero" id="top">
@@ -570,7 +571,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126c" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126e" defer></script>
 </body>
 </html>
 @endverbatim

@@ -126,6 +126,33 @@ a:hover { text-decoration: underline; }
 .nav-list a:hover,
 .nav-list a.is-active { color: var(--white); }
 
+/* Penukar bahasa di ujung kanan bilah bab. Spacer ::before selebar penukar
+   menjaga daftar bab tetap di tengah; spacer itu yang lebih dulu menyusut
+   kalau lebar layar pas-pasan. */
+.site-nav { display: flex; }
+.site-nav::before { content: ""; flex: 0 1 84px; }
+.nav-list { flex: 1 0 auto; }
+.nav-lang {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  box-sizing: border-box;
+  width: 84px;
+  padding-right: 16px;
+  color: var(--nav-link);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+}
+.nav-lang a { color: inherit; text-decoration: none; transition: color 0.2s; }
+.nav-lang a:hover,
+.nav-lang a.is-current { color: var(--white); text-decoration: none; }
+@media (min-width: 1101px) and (max-width: 1340px) {
+  .nav-list a { padding: 9px 6px; font-size: 14px; line-height: 14px; }
+}
+
 .nav-toggle {
   display: none;
   align-items: center;
@@ -169,6 +196,12 @@ a:hover { text-decoration: underline; }
     background: none;
   }
   .site-nav.is-open { left: 0; background: var(--white); }
+  .site-nav::before { content: none; }
+  /* Di layar sempit penukar bahasa muncul di strip putih saat menu bab dibuka. */
+  .nav-lang { display: none; order: -1; width: auto; margin-right: auto; padding: 0 0 0 16px; color: #6a7282; font-size: 15px; }
+  .site-nav.is-open .nav-lang { display: flex; }
+  .nav-lang a:hover,
+  .nav-lang a.is-current { color: #000; }
   .nav-toggle { display: flex; }
   .nav-list {
     position: fixed;
@@ -900,6 +933,17 @@ html.pp-open .pp-menu { visibility: visible; transform: none; transition: transf
     margin-bottom: 0;
     pointer-events: auto;
   }
+}
+
+/* Selagi navbar Pasopati (yang punya EN | ID sendiri) masih terlihat, penukar
+   bahasa di bilah bab disembunyikan; main.js menandai <html> dengan pp-gone
+   begitu navbar tergulir habis. Tempatnya tetap dipesan supaya daftar bab
+   tidak bergeser. */
+.has-pp-nav .nav-lang { opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0s 0.2s; }
+html.pp-gone .has-pp-nav .nav-lang { opacity: 1; visibility: visible; transition: opacity 0.2s; }
+@media (max-width: 1100px) {
+  /* Menu bab yang terbuka menutupi navbar, jadi penukarnya selalu tampil di sana. */
+  .has-pp-nav .site-nav.is-open .nav-lang { opacity: 1; visibility: visible; }
 }
 
 /* Hero mengisi sisa layar di bawah navbar, bukan tinggi layar penuh. */

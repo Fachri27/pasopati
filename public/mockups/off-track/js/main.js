@@ -264,10 +264,29 @@
 
   runScroll();
 
+  /* Switching language keeps the reader in the chapter they are reading:
+     chapter ids are the same in both languages. */
+  Array.prototype.slice.call(document.querySelectorAll('[data-lang-switch]')).forEach(function (a) {
+    a.addEventListener('click', function () {
+      var current = document.querySelector('[data-nav].is-active');
+      a.hash = current ? current.getAttribute('data-nav') : '';
+    });
+  });
+
   /* ------------------------------------------- Pasopati site menu */
 
   var ppMenu = document.querySelector('[data-pp-menu]');
   if (ppMenu) {
+    /* The chapter bar's own language switch only shows once the site
+       navbar (which carries one too) has scrolled out of view. */
+    var ppNav = document.querySelector('.pp-nav');
+    if (ppNav && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        document.documentElement.classList.toggle('pp-gone', !entries[0].isIntersecting);
+      }).observe(ppNav);
+    } else {
+      document.documentElement.classList.add('pp-gone');
+    }
     var ppOpenBtn = document.querySelector('[data-pp-open]');
     var ppCloseBtn = ppMenu.querySelector('[data-pp-close]');
     var ppOverlay = document.querySelector('[data-pp-overlay]');
