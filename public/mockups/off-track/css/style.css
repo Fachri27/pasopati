@@ -949,11 +949,16 @@ html.pp-gone .has-pp-nav .nav-lang { opacity: 1; visibility: visible; transition
 /* Hero mengisi sisa layar di bawah navbar, bukan tinggi layar penuh. */
 .has-pp-nav .hero { height: calc(100vh - 64px); height: calc(100svh - 64px); }
 
-/* Sampul 1:1 versi Indonesia tetap memenuhi layar seperti versi Inggris.
-   Di layar lebar gambarnya terpotong atas-bawah, jadi titik fokusnya digeser
-   ke atas supaya pelat judul utuh; layar tegak memakai sampul A4. */
-.hero--square img { object-position: 50% 3%; }
-@media (max-aspect-ratio: 1/1) { .hero--square img { object-position: 50% 50%; } }
+/* Lebar teks disamakan dengan artikel Pasopati: kolom isi di sana max-w-2xl
+   (672px) dengan px-5, jadi barisnya 632px. Hanya teks yang dipersempit;
+   gambar dan video di dalam kolom tetap selebar kolom aslinya. */
+:root { --text-w: 632px; }
+.s-text:not(.two-up) > div > :not(figure),
+.s-tom.is-long .tom-body > :not(figure) {
+  max-width: var(--text-w);
+  margin-left: auto;
+  margin-right: auto;
+}
 
 /* Tombol yang berdampingan dalam satu baris (turun baris kalau sempit). */
 .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px; margin: 1.2em 0; }

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126h">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126i">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -53,8 +53,8 @@
     <div class="nav-lang" role="group" aria-label="Bahasa"><a href="/en/expose/off-track" lang="en" hreflang="en" data-lang-switch>EN</a><span aria-hidden="true">|</span><a href="/id/expose/off-track" lang="id" hreflang="id" data-lang-switch class="is-current" aria-current="true">ID</a></div>
   </nav>
   <main id="main">
-<header class="hero hero--square" id="top">
-  <picture><source media="(max-aspect-ratio: 1/1)" srcset="/mockups/off-track/assets/img/earthsight-offtrack-a4-id.jpg"><img src="/mockups/off-track/assets/img/earthsight-offtrack-1x1-id.jpg" alt="Off Track: industri kendaraan rekreasi Amerika masih memicu deforestasi. Ilustrasi sebuah RV yang terparkir di antara hutan hujan dan lahan gundul, di samping papan bertuliskan ‘Kawasan Dilindungi’." fetchpriority="high"></picture>
+<header class="hero" id="top">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="/mockups/off-track/assets/img/earthsight-offtrack-a4-id.jpg"><img src="/mockups/off-track/assets/img/earthsight-offtrack-16x9-id.jpg" alt="Off Track: industri kendaraan rekreasi Amerika masih memicu deforestasi. Ilustrasi sebuah RV yang terparkir di antara hutan hujan dan lahan gundul, di samping papan bertuliskan ‘Kawasan Dilindungi’." fetchpriority="high"></picture>
 </header>
 <div class="chapter" id="front">
 <section class="s-text">
@@ -590,7 +590,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126h" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126i" defer></script>
 </body>
 </html>
 @endverbatim
