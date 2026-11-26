@@ -294,7 +294,7 @@
 </section>
 <section class="s-text">
   <div class="col-10">
-<figure class="inline-media size-100"><img src="/mockups/off-track/assets/img/pie-v4.jpg" width="750" height="533" alt="Diagram donat: tiga pabrik yang terkait dengan pembabatan hutan memasok 38% ekspor kayu lapis lauan Indonesia ke AS pada 2025. Aksha Karunia 27%, Segara Timber 6%, Kayu Lapis Asli Murni 5%, lainnya 62%." loading="lazy" decoding="async"></figure>
+<figure class="inline-media size-100"><img src="/mockups/off-track/assets/img/pie-v4-id.jpg" width="1800" height="1280" alt="Diagram donat: tiga pabrik yang terkait dengan pembabatan hutan memasok 38% ekspor kayu lapis lauan Indonesia ke AS pada 2025. Aksha Karunia 27%, Segara Timber 6%, Kayu Lapis Asli Murni 5%, lainnya 62%." loading="lazy" decoding="async"></figure>
   </div>
 </section>
 <section class="s-twocol media-first" data-twocol>
@@ -476,7 +476,7 @@
   </div>
 </section>
 <section class="s-media">
-  <figure><img src="/mockups/off-track/assets/img/rv-graphic-v2.jpg" width="1600" height="1137" alt="Infografik: tiga perusahaan mendominasi pasar RV AS. Thor Industries, Forest River, dan Winnebago membuat 84% dari seluruh RV baru yang terjual di AS dan Kanada pada 2025." loading="lazy" decoding="async"><figcaption><p>Thor, Forest River, dan Winnebago menguasai 84% pasar RV Amerika Utara © Auriga / Earthsight</p></figcaption></figure>
+  <figure><img src="/mockups/off-track/assets/img/rv-graphic-v2-id.jpg" width="2400" height="1706" alt="Infografik: tiga perusahaan mendominasi pasar kendaraan rekreasi (RV) di AS. Thor Industries (39%), Forest River (36%), dan Winnebago (9%) memproduksi 84% dari seluruh RV baru yang terjual di AS dan Kanada pada 2025." loading="lazy" decoding="async"><figcaption><p>Thor, Forest River, dan Winnebago menguasai 84% pasar RV Amerika Utara © Auriga / Earthsight</p></figcaption></figure>
 </section>
 <section class="s-text">
   <div class="col-8">
