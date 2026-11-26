@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126g">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126h">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -62,8 +62,10 @@
 <h1 class="ts-large ta-center"><span class="c-blue"><strong>OFF TRACK</strong></span></h1>
 <p class="ts-xxsmall ta-center"><span class="c-black">American RV makers still driving deforestation in Borneo</span></p>
 <p class="ts-smallest ta-center"><em>Off Track was published on 30</em><sup><em>th</em></sup><em> November 2026</em></p>
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Read the press release</a></p>
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/media/download/2723" class="btn" target="_blank" rel="noopener">PDF version</a></p>
+<div class="btn-row">
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Read the press release</a></p>
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2723" class="btn" target="_blank" rel="noopener">PDF version</a></p>
+</div>
 <hr class="divider">
 <p class="ts-small ta-center"><strong>Key Findings</strong></p>
 <ul data-text-block-font=""><li>Plywood from companies linked to deforestation and illegal logging in Indonesian Borneo is making its way into the supply chains of Thor Industries, Forest River and Winnebago – the three biggest makers of recreational vehicles (RVs) in the United States. None of these companies have policies to ensure the wood they use is sustainable</li><li>Lauan, also known as meranti, is a tropical hardwood widely used in RV construction. It grows only in the rainforests of Southeast Asia, home to many Indigenous communities alongside orangutans, sun bears and hornbills. The RV industry is the largest consumer of tropical wood in the United States – an estimated 500 tropical trees are cut down every day to supply it, mostly in Indonesia</li><li>Three Indonesian mills that bought wood produced through the clearance of Borneo’s rainforests accounted for 38 per cent of all Indonesia’s lauan plywood exports to the US in 2025 – more than 50,000 tonnes</li><li>For the first time, Earthsight has linked illegal logging in a unique forest landscape in Borneo to supply chains serving the US RV industry</li><li>A timber company run by a close political ally of Indonesian President Prabowo Subianto illegally felled trees within forest it was required to protect between October 2022 and July 2024, and sold the timber to companies supplying the US RV industry. This logging took place in critical orangutan habitat, in a landscape with a rich Indigenous history, where cave art dates back around 40,000 years</li><li>In 2025, a company owned by the biggest deforester in Indonesia’s palm oil industry sold timber from deforestation to a plywood mill which supplies the US RV industry. The palm oil company is also in conflict with the Indigenous Dayak Basap community, which fined it for destroying sacred trees</li><li>Companies linked to the Salim Group – the conglomerate behind Indomie instant noodles, headed by one of Indonesia's richest men – profit at multiple stages in the supply chain. Two companies connected to the Salim Group cleared natural forest in 2025, including orangutan habitat, and sold the timber to a third, a mill that turned it into plywood for the US market</li><li>None of the major RV makers have committed to using only deforestation-free wood, despite front-page coverage in <em>The New York Times</em>, investor concerns and sustained campaigning by US group Mighty Earth. Eight members of Congress, led by Senator Cory Booker and Representative Andrea Salinas, have called on the industry to remove deforestation from its supply chains</li><li>This exposes the stark hypocrisy of an industry that has built its identity around enjoyment of nature and the outdoors, while profiting from the destruction of some of the world’s most precious remaining wilderness</li><li>RV makers must stop using timber from deforestation and put in place robust traceability systems to ensure all wood is sustainably sourced</li><li>We approached companies at every stage of the supply chain for comment. We received responses from RV makers Brinkley RV and Winnebago Industries, US timber importer Tumac Lumber, Indonesian timber dealer Cipayung Jaya Timberindo, and Indonesian plywood exporters Aksha Karunia Mill and Segara Timber</li>
@@ -587,7 +589,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126g" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126h" defer></script>
 </body>
 </html>
 @endverbatim

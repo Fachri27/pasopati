@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126g">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126h">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -53,8 +53,8 @@
     <div class="nav-lang" role="group" aria-label="Bahasa"><a href="/en/expose/off-track" lang="en" hreflang="en" data-lang-switch>EN</a><span aria-hidden="true">|</span><a href="/id/expose/off-track" lang="id" hreflang="id" data-lang-switch class="is-current" aria-current="true">ID</a></div>
   </nav>
   <main id="main">
-<header class="hero is-boxed" id="top">
-  <img src="/mockups/off-track/assets/img/earthsight-offtrack-1x1-id.jpg" width="1712" height="1712" alt="Off Track: industri kendaraan rekreasi Amerika masih memicu deforestasi. Ilustrasi sebuah RV yang terparkir di antara hutan hujan dan lahan gundul, di samping papan bertuliskan ‘Kawasan Dilindungi’." fetchpriority="high">
+<header class="hero hero--square" id="top">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="/mockups/off-track/assets/img/earthsight-offtrack-a4-id.jpg"><img src="/mockups/off-track/assets/img/earthsight-offtrack-1x1-id.jpg" alt="Off Track: industri kendaraan rekreasi Amerika masih memicu deforestasi. Ilustrasi sebuah RV yang terparkir di antara hutan hujan dan lahan gundul, di samping papan bertuliskan ‘Kawasan Dilindungi’." fetchpriority="high"></picture>
 </header>
 <div class="chapter" id="front">
 <section class="s-text">
@@ -63,8 +63,10 @@
 <h1 class="ts-large ta-center"><span class="c-blue"><strong>OFF TRACK</strong></span></h1>
 <p class="ts-xxsmall ta-center"><span class="c-black">Produsen RV Amerika masih mendorong deforestasi di Kalimantan</span></p>
 <p class="ts-smallest ta-center"><em>Off Track diterbitkan pada 30 November 2026</em></p>
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Baca Siaran Pers</a></p>
-<p class="btn-wrap ta-center"><a href="/mockups/off-track/assets/pdf/off-track-id.pdf" class="btn" target="_blank" rel="noopener">Versi PDF</a></p>
+<div class="btn-row">
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Siaran Pers</a></p>
+<p class="btn-wrap"><a href="/mockups/off-track/assets/pdf/off-track-id.pdf" class="btn" target="_blank" rel="noopener">Versi PDF</a></p>
+</div>
 <hr class="divider">
 <p class="ts-small ta-center"><strong>Temuan Kunci</strong></p>
 <ul data-text-block-font=""><li>Kayu lapis hasil deforestasi dan pembalakan liar di Kalimantan berakhir di pabrik Thor Industries, Forest River, dan Winnebago, tiga produsen kendaraan rekreasi (RV) terbesar di Amerika Serikat. Tidak satupun dari ketiga perusahaan itu punya kebijakan untuk memastikan kayu yang mereka gunakan lestari dan bertanggung jawab</li><li>Lauan, atau meranti, merupakan kayu keras tropis bahan baku pembuatan mobil rekreasi (RV). Kayu ini hanya tumbuh di hutan alam Asia Tenggara, ruang bagi banyak masyarakat adat serta habitat satwa langka seperti orangutan, beruang madu, dan rangkong. Industri RV adalah konsumen kayu tropis terbesar di Amerika Serikat. Diperkirakan, 500 pohon dibabat setiap hari untuk memasok kebutuhan tersebut, hampir semuanya dari Indonesia.</li><li>Tiga pabrik di Indonesia pembeli kayu hasil pembabatan hutan alam Kalimantan menguasai 38 persen ekspor kayu lapis lauan Indonesia ke Amerika Serikat pada 2025, atau lebih dari 50.000 ton.</li><li>Untuk pertama kalinya, Earthsight berhasil menghubungkan pembalakan liar di salah satu lanskap hutan yang unik di Kalimantan dengan rantai pasok industri RV Amerika Serikat.</li><li>Sebuah perusahaan kayu yang diduga dijalankan oleh sekutu politik Presiden Prabowo Subianto menebang pohon secara ilegal di kawasan hutan yang justru wajib dilindungi sepanjang Oktober 2022 hingga Juli 2024. Perusahaan itu lalu menjual kayunya kepada perusahaan pemasok industri RV AS. Penebangan ini merusak habitat penting orangutan di bentang alam yang kaya sejarah masyarakat adat, tempat lukisan gua berumur sekitar 40.000 tahun.</li><li>Pada 2025, sebuah perusahaan milik pembabat hutan terbesar di industri sawit Indonesia menjual kayu hasil deforestasi kepada pabrik kayu lapis pemasok industri RV Amerika Serikat. Perusahaan sawit ini juga berkonflik dengan masyarakat adat Dayak Basap, yang menjatuhkan denda adat kepada perusahaan itu karena merusak pohon-pohon sakral.</li><li>Perusahaan-perusahaan yang terkait Salim Group–konglomerat di balik mie instan Indomie, salah satu orang terkaya Indonesia–meraup untung di berbagai mata rantai pasok. Dua perusahaan Salim Group membabat hutan alam pada 2025, termasuk habitat orangutan, lalu menjual kayunya ke pihak ketiga, yang mengolahnya menjadi kayu lapis untuk pasar Amerika Serikat.</li><li>Tak satu pun produsen RV besar berkomitmen menggunakan kayu bebas deforestasi, padahal kasus ini sudah menjadi berita halaman depan <em>The New York Times</em>, memicu kekhawatiran investor, dan terus digugat kelompok kampanye Amerika, Mighty Earth. Delapan anggota Kongres, dipimpin Senator Cory Booker dan anggota Kongres Andrea Salinas, telah mendesak industri ini untuk membersihkan rantai pasoknya dari deforestasi.</li><li>Hal ini mengungkap tabir kemunafikan sebuah industri yang membangun citranya di atas kenikmatan menyatu dengan alam bebas, sambil meraup untung dari penghancuran sebagian hutan belantara paling berharga yang masih tersisa di dunia.</li><li>Produsen RV harus berhenti menggunakan kayu hasil deforestasi dan membangun sistem ketertelusuran yang kuat untuk memastikan seluruh kayu berasal dari sumber lestari.</li><li>Kami menghubungi perusahaan di setiap tahapan rantai pasok untuk meminta tanggapan. Kami menerima respons dari produsen kendaraan rekreasi Brinkley RV dan Winnebago Industries, importir kayu asal AS Tumac Lumber, pedagang kayu asal Indonesia Cipayung Jaya Timberindo, serta eksportir kayu lapis asal Indonesia Aksha Karunia Mill dan Segara Timber.</li>
@@ -588,7 +590,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126g" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126h" defer></script>
 </body>
 </html>
 @endverbatim
