@@ -362,7 +362,7 @@
   </div>
 </section>
 <section class="s-media">
-  <figure><img src="/mockups/off-track/assets/img/pt-kayu-lapis-asli-murni-v9.jpg" width="1600" height="1016" alt="Diagram rantai pasok: kayu dari PT Indosubur Sukses Makmur, PT Wana Kaltim Lestari, dan PT Tridaya Hutan Lestari mengalir melalui PT Kayu Lapis Asli Murni ke importir AS, pembuat komponen RV, dan produsen RV Thor, Forest River, serta Winnebago." loading="lazy" decoding="async"><figcaption><p>Menelusuri kayu deforestasi dari Kalimantan ke industri RV Amerika melalui Kayu Lapis Asli Murni © Auriga / Earthsight</p></figcaption></figure>
+  <figure><img src="/mockups/off-track/assets/img/pt-kayu-lapis-asli-murni-v10-id.jpg" width="2400" height="1525" alt="Diagram rantai pasok: kayu dari PT Indosubur Sukses Makmur, PT Wana Kaltim Lestari, dan PT Tridaya Hutan Lestari mengalir melalui PT Kayu Lapis Asli Murni ke importir AS (Tumac Lumber, MJB Wood, Wood Brokerage International, Far East American, Great Lakes Lamination), produsen suku cadang RV Patrick dan Genesis Products, lalu ke produsen RV Winnebago, Forest River, Thor, dan Brinkley." loading="lazy" decoding="async"><figcaption><p>Menelusuri kayu deforestasi dari Kalimantan ke industri RV Amerika melalui Kayu Lapis Asli Murni © Auriga / Earthsight</p></figcaption></figure>
 </section>
 <section class="s-text">
   <div class="col-8">
@@ -371,7 +371,7 @@
   </div>
 </section>
 <section class="s-media">
-  <figure><img src="/mockups/off-track/assets/img/pt-segara-timber-v3.jpg" width="2183" height="932" alt="Diagram rantai pasok: kayu dari PT Tanjung Redeb Hutani, PT Kaltim Bhumi Palma, dan PT Mulia Agro Utama mengalir melalui PT Segara Timber dan Argo Fine Imports ke Patrick Industries, lalu ke Thor, Winnebago, dan Forest River." loading="lazy" decoding="async"><figcaption><p>Menelusuri kayu deforestasi dari Kalimantan ke industri RV Amerika melalui Segara Timber © Auriga / Earthsight</p></figcaption></figure>
+  <figure><img src="/mockups/off-track/assets/img/pt-segara-timber-v3-id.jpg" width="2400" height="1116" alt="Diagram rantai pasok: kayu dari PT Indosubur Sukses Makmur, PT Tanjung Redeb Hutani, PT Kaltim Bhumi Palma, dan PT Mulia Agro Utama mengalir melalui PT Segara Timber dan Argo Fine Imports ke Patrick Industries, lalu ke Thor, Winnebago, dan Forest River." loading="lazy" decoding="async"><figcaption><p>Menelusuri kayu deforestasi dari Kalimantan ke industri RV Amerika melalui Segara Timber © Auriga / Earthsight</p></figcaption></figure>
 </section>
 <section class="s-text">
   <div class="col-8">
