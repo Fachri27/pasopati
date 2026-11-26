@@ -11,9 +11,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126e">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126f">
+  <script>
+    /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
+       main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
+       tetap dibuka setelah 30 detik. */
+    document.documentElement.classList.add('ot-js', 'ot-loading');
+    window.__otFailsafe = setTimeout(function () {
+      document.documentElement.classList.remove('ot-loading');
+      var p = document.getElementById('ot-preloader');
+      if (p) p.hidden = true;
+    }, 30000);
+  </script>
 </head>
 <body class="has-pp-nav">
+  <div class="ot-preloader" id="ot-preloader" role="status" aria-live="polite">
+    <img class="ot-preloader__logo" src="/img/logo_pasopati.png" alt="Pasopati Project" width="1735" height="152">
+    <div class="ot-preloader__bar" aria-hidden="true"><span data-ot-fill></span></div>
+    <p class="ot-preloader__text">Loading the report… <span data-ot-pct>0%</span></p>
+    <button class="ot-preloader__skip" type="button" data-ot-skip hidden>Skip</button>
+  </div>
   <a class="skip-link" href="#main">Skip to main content</a>
 @endverbatim
 @include('front.components.navbar-offtrack')
@@ -570,7 +587,7 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126e" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126f" defer></script>
 </body>
 </html>
 @endverbatim

@@ -303,4 +303,95 @@
       if (e.key === 'Escape' && ppIsOpen()) setPp(false);
     });
   }
+  /* ------------------------------------------------------ preloader */
+
+  /* Holds the page behind an overlay until every image has been fetched, so
+     nothing pops in while reading. Images are lazy in the markup, so they are
+     requested here through Image(); the lazy <img> tags then render straight
+     from cache. Videos are not preloaded (they stream when scrolled to). */
+  (function () {
+    var root = document.documentElement;
+    var pre = document.getElementById('ot-preloader');
+    if (!pre || !root.classList.contains('ot-loading')) return;
+    clearTimeout(window.__otFailsafe);
+
+    var fill = pre.querySelector('[data-ot-fill]');
+    var pct = pre.querySelector('[data-ot-pct]');
+    var skip = pre.querySelector('[data-ot-skip]');
+    var finished = false;
+    var skipTimer, stallTimer;
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearTimeout(skipTimer);
+      clearTimeout(stallTimer);
+      root.classList.remove('ot-loading');
+      pre.classList.add('is-done');
+      /* The scroll lock may have swallowed the jump to a #chapter link. */
+      if (location.hash.length > 1) {
+        var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView();
+      }
+      setTimeout(function () { pre.hidden = true; }, 400);
+      runScroll();
+    }
+
+    /* Respect the reader's data-saver setting: open at once, load lazily. */
+    if (navigator.connection && navigator.connection.saveData) { finish(); return; }
+
+    var urls = [];
+    var waitFor = [];
+    function addUrl(u) { if (u && urls.indexOf(u) < 0) urls.push(u); }
+    Array.prototype.slice.call(document.images).forEach(function (img) {
+      if (pre.contains(img)) return;
+      /* <picture> picks its own source; wait for that element instead. */
+      if (img.parentNode && img.parentNode.nodeName === 'PICTURE') waitFor.push(img);
+      else addUrl(img.getAttribute('src'));
+    });
+    Array.prototype.slice.call(document.querySelectorAll('video[poster]')).forEach(function (v) {
+      addUrl(v.getAttribute('poster'));
+    });
+
+    var total = urls.length + waitFor.length;
+    var done = 0;
+    function armStall() {
+      /* Nothing finished for 20 s: the connection has stalled, stop waiting. */
+      clearTimeout(stallTimer);
+      stallTimer = setTimeout(finish, 20000);
+    }
+    function tick() {
+      done++;
+      var p = total ? Math.round(done / total * 100) : 100;
+      if (fill) fill.style.width = p + '%';
+      if (pct) pct.textContent = p + '%';
+      if (done >= total) {
+        /* Everything is in cache: attach it to the lazy <img> tags right away
+           instead of leaving that to the scroll position. */
+        Array.prototype.slice.call(document.images).forEach(function (img) { img.loading = 'eager'; });
+        finish();
+      } else {
+        armStall();
+      }
+    }
+    if (!total) { finish(); return; }
+
+    if (skip) {
+      skip.addEventListener('click', finish);
+      skipTimer = setTimeout(function () { if (!finished) skip.hidden = false; }, 6000);
+    }
+    armStall();
+
+    waitFor.forEach(function (img) {
+      if (img.complete) { tick(); return; }
+      var once = function () { img.removeEventListener('load', once); img.removeEventListener('error', once); tick(); };
+      img.addEventListener('load', once);
+      img.addEventListener('error', once);
+    });
+    urls.forEach(function (u) {
+      var im = new Image();
+      im.onload = im.onerror = tick;
+      im.src = u;
+    });
+  })();
 })();
