@@ -264,6 +264,16 @@
 
   runScroll();
 
+  /* ---------------------------------------------------- scroll to top */
+
+  var toTop = document.querySelector('[data-to-top]');
+  if (toTop) {
+    onScroll(function () { toTop.classList.toggle('is-visible', window.scrollY > 300); });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+    });
+  }
+
   /* Switching language keeps the reader in the chapter they are reading:
      chapter ids are the same in both languages. */
   Array.prototype.slice.call(document.querySelectorAll('[data-lang-switch]')).forEach(function (a) {

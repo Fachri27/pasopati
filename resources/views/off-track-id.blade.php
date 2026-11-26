@@ -11,8 +11,8 @@
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126i">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126j">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -590,7 +590,10 @@
 </section>
 </div>
   </main>
-  <script src="/mockups/off-track/js/main.js?v=20261126i" defer></script>
+  <button class="to-top" type="button" aria-label="Kembali ke atas" data-to-top>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+  <script src="/mockups/off-track/js/main.js?v=20261126j" defer></script>
 </body>
 </html>
 @endverbatim
