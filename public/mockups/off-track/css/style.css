@@ -949,6 +949,30 @@ html.pp-gone .has-pp-nav .nav-lang { opacity: 1; visibility: visible; transition
 /* Hero mengisi sisa layar di bawah navbar, bukan tinggi layar penuh. */
 .has-pp-nav .hero { height: calc(100vh - 64px); height: calc(100svh - 64px); }
 
+/* Hero berbingkai (sampul 1:1 versi Indonesia): lebarnya dibatasi seperti
+   gambar utama artikel Pasopati (max-w-4xl + px-5 di front.page-expose),
+   bukan memenuhi layar. Gambar tampil utuh, tidak dipotong. */
+.hero.is-boxed,
+.has-pp-nav .hero.is-boxed {
+  box-sizing: border-box;
+  max-width: 56rem;
+  height: auto;
+  min-height: 0;
+  margin: 0 auto;
+  padding: calc(var(--nav-h) + 40px) 20px 0;
+  overflow: visible;
+  background: none;
+}
+.hero.is-boxed img {
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 1100px) {
+  /* Beri ruang untuk tombol menu bab di pojok kanan atas. */
+  .hero.is-boxed, .has-pp-nav .hero.is-boxed { padding-top: 62px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pp-menu, .pp-overlay { transition: none !important; }
 }
