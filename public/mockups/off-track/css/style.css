@@ -57,6 +57,10 @@ figure { margin: 0; }
 /* As in the original, underlines come from the <u> inside each link. */
 a { color: var(--link); text-decoration: none; }
 a u { text-underline-offset: 0.15em; }
+
+/* Nomor catatan kaki: lebih kecil dari bawaan peramban, dan tanpa tinggi
+   baris sendiri supaya baris yang memuatnya tidak lebih renggang. */
+sup { position: relative; top: -0.55em; vertical-align: baseline; font-size: 0.66em; line-height: 0; }
 a:hover { text-decoration: underline; }
 .s-tom.is-dark a { color: var(--white); }
 

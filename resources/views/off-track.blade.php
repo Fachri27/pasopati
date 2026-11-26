@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126j">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126k">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -271,7 +271,7 @@
 </section>
 <section class="s-text">
   <div class="col-8">
-<p>Eleven of these shipments, totalling 361m³, went to Aksha Karunia.<sup>44</sup> PT Cipayung Jaya Timberindo did not respond to our request for comment.</p>
+<p>Eleven of these shipments, totalling 361m³, went to Aksha Karunia.<a href="https://www.earthsight.org.uk/media/download/2722" target="_blank" rel="noopener"><sup>44</sup></a> PT Cipayung Jaya Timberindo did not respond to our request for comment.</p>
 <p>Aksha Karunia told Earthsight and Auriga that it had no business dealings with ISM in 2026, and that its timber comes from legally verified concessions. It said that when supplies run short, it also buys from other mills, and that it would check the matter with Cipayung Jaya Timberindo. It added that it would be more selective and carry out more thorough checks on the origins of timber bought from third parties.<a href="https://www.earthsight.org.uk/media/download/2722" target="_blank" rel="noopener"><sup>45</sup></a></p>
 <p>Its response suggests that, until we raised it, the company had not checked where this timber had been sourced from.</p>
 <p>Together, KLAM, Aksha Karunia and Segara Timber made up 38 per cent of Indonesia’s lauan plywood exports to the US in 2025.<a href="https://www.earthsight.org.uk/media/download/2722" target="_blank" rel="noopener"><sup>46</sup></a> Our investigation reveals that all three bought deforestation wood in either 2025 or 2026, or both.</p>
@@ -592,7 +592,7 @@
   <button class="to-top" type="button" aria-label="Back to top" data-to-top>
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
   </button>
-  <script src="/mockups/off-track/js/main.js?v=20261126j" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126k" defer></script>
 </body>
 </html>
 @endverbatim
