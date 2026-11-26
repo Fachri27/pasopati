@@ -38,6 +38,7 @@
 <div class="chapter" id="front">
 <section class="s-text">
   <div class="col-8">
+<h3 class="ts-xxsmall ta-center c-red"><strong>EMBARGO:</strong>&nbsp;<strong>00.01 EST / 05.01 GMT pada Senin, 30 November 2026</strong></h3>
 <h1 class="ts-large ta-center"><span class="c-blue"><strong>OFF TRACK</strong></span></h1>
 <p class="ts-xxsmall ta-center"><span class="c-black">Produsen RV Amerika masih mendorong deforestasi di Kalimantan</span></p>
 <p class="ts-smallest ta-center"><em>Off Track diterbitkan pada 30 November 2026</em></p>

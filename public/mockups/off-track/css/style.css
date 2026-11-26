@@ -225,6 +225,7 @@ a:hover { text-decoration: underline; }
 
 :is(.s-text, .tom-body, .sp-card, .tc-text) h1,
 :is(.s-text, .tom-body, .sp-card, .tc-text) h2 { margin: 0.67em 0; font-weight: 400; }
+:is(.s-text, .tom-body, .sp-card, .tc-text) h3 { margin: 0 0 1em; font-weight: 700; }
 
 .f-serif { font-family: var(--serif); line-height: 1.8; }
 
@@ -251,6 +252,7 @@ a:hover { text-decoration: underline; }
 .ta-right { text-align: right; }
 
 .c-blue { color: var(--blue); }
+.c-red { color: #ff0000; }
 .c-orange { color: var(--orange); }
 .c-gold { color: var(--gold); }
 .c-white { color: var(--white); }
