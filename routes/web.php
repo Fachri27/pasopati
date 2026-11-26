@@ -97,8 +97,12 @@ Route::middleware(['setlocale'])->prefix('{locale}')->where(['locale' => 'id|en'
 
     // Laporan "Off Track" (Earthsight × Auriga). Asetnya di public/mockups/off-track.
     // Naskahnya statis, jadi tiap bahasa punya view sendiri (off-track-id = terjemahan).
-    Route::get('/off-track', fn (string $locale) => view($locale === 'id' ? 'off-track-id' : 'off-track'))
+    // Harus di atas catch-all /{page_type}/{slug}: tanpa itu "expose/off-track"
+    // dicari sebagai artikel CMS bertipe expose.
+    Route::get('/expose/off-track', fn (string $locale) => view($locale === 'id' ? 'off-track-id' : 'off-track'))
         ->name('off-track');
+    // Alamat lama (sebelum pindah ke bawah /expose) tetap sampai ke halaman yang sama.
+    Route::get('/off-track', fn (string $locale) => redirect()->route('off-track', ['locale' => $locale]));
 
     // public catch-all page preview (at end)
     Route::get('/{page_type}/{slug}', [PageController::class, 'preview'])->name('show-page');

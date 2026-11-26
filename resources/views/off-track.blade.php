@@ -49,7 +49,7 @@
         <li><a href="#chapter-5" data-nav="chapter-5">5. A better way to build</a></li>
         <li><a href="#recommendations" data-nav="recommendations">Recommendations</a></li>
     </ul>
-    <div class="nav-lang" role="group" aria-label="Language"><a href="/en/off-track" lang="en" hreflang="en" data-lang-switch class="is-current" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="/id/off-track" lang="id" hreflang="id" data-lang-switch>ID</a></div>
+    <div class="nav-lang" role="group" aria-label="Language"><a href="/en/expose/off-track" lang="en" hreflang="en" data-lang-switch class="is-current" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="/id/expose/off-track" lang="id" hreflang="id" data-lang-switch>ID</a></div>
   </nav>
   <main id="main">
 <header class="hero" id="top">

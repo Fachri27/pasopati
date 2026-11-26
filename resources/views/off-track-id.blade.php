@@ -50,7 +50,7 @@
         <li><a href="#chapter-5" data-nav="chapter-5">5. Cara Membuat yang Lebih Baik</a></li>
         <li><a href="#recommendations" data-nav="recommendations">Rekomendasi</a></li>
     </ul>
-    <div class="nav-lang" role="group" aria-label="Bahasa"><a href="/en/off-track" lang="en" hreflang="en" data-lang-switch>EN</a><span aria-hidden="true">|</span><a href="/id/off-track" lang="id" hreflang="id" data-lang-switch class="is-current" aria-current="true">ID</a></div>
+    <div class="nav-lang" role="group" aria-label="Bahasa"><a href="/en/expose/off-track" lang="en" hreflang="en" data-lang-switch>EN</a><span aria-hidden="true">|</span><a href="/id/expose/off-track" lang="id" hreflang="id" data-lang-switch class="is-current" aria-current="true">ID</a></div>
   </nav>
   <main id="main">
 <header class="hero" id="top">
