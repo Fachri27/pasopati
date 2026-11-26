@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126m">
+  <link rel="stylesheet" href="/mockups/off-track/css/style.css?v=20261126n">
   <script>
     /* Preloader: ditandai dari sini supaya tampil sebelum halaman tergambar.
        main.js yang menjalankannya; kalau main.js tak pernah jalan, halaman
@@ -570,9 +570,11 @@
 </section>
 <section class="s-text">
   <div class="col-8">
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/off-track-responses" class="btn" target="_blank" rel="noopener">Company responses</a></p>
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/media/download/2722" class="btn" target="_blank" rel="noopener">References</a></p>
-<p class="btn-wrap ta-center"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Press release</a></p>
+<div class="btn-row">
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/off-track-responses" class="btn" target="_blank" rel="noopener">Company responses</a></p>
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2722" class="btn" target="_blank" rel="noopener">References</a></p>
+<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Press release</a></p>
+</div>
 <p class="ts-xxsmall"><strong>Credits </strong></p>
 <p>Research: <a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener">Earthsight</a> and <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a> <br>Footage and imagery:<a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener"> Earthsight</a>, <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a> and <a href="https://mightyearth.org/" target="_blank" rel="noopener">Mighty Earth </a><br>Cover illustration: <a href="https://www.instagram.com/alicekmccall/" target="_blank" rel="noopener">Alice McCall</a> <br></p>
 <p class="ts-xxsmall"><strong>Acknowledgements<br></strong></p>
@@ -592,7 +594,7 @@
   <button class="to-top" type="button" aria-label="Back to top" data-to-top>
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
   </button>
-  <script src="/mockups/off-track/js/main.js?v=20261126m" defer></script>
+  <script src="/mockups/off-track/js/main.js?v=20261126n" defer></script>
 </body>
 </html>
 @endverbatim
