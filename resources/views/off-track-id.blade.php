@@ -6,8 +6,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Off Track</title>
-  <meta name="description" content="Produsen RV Amerika masih mendorong deforestasi di Kalimantan. Investigasi Earthsight dan Auriga Nusantara.">
+@endverbatim
+  @include('front.components.meta-offtrack')
+@verbatim
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
