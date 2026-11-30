@@ -64,7 +64,7 @@
 <p class="ts-xxsmall ta-center"><span class="c-black">American RV makers still driving deforestation in Borneo</span></p>
 <p class="ts-smallest ta-center"><em>Off Track was published on 30</em><sup><em>th</em></sup><em> November 2026</em></p>
 <div class="btn-row">
-<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Read the press release</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-press-release-en.pdf" class="btn" target="_blank" rel="noopener">Read the press release</a></p>
 <p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2723" class="btn" target="_blank" rel="noopener">PDF version</a></p>
 </div>
 <hr class="divider">
@@ -574,7 +574,7 @@
 <div class="btn-row">
 <p class="btn-wrap"><a href="https://www.earthsight.org.uk/off-track-responses" class="btn" target="_blank" rel="noopener">Company responses</a></p>
 <p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2722" class="btn" target="_blank" rel="noopener">References</a></p>
-<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Press release</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-press-release-en.pdf" class="btn" target="_blank" rel="noopener">Press release</a></p>
 </div>
 <p class="ts-xxsmall"><strong>Credits </strong></p>
 <p>Research: <a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener">Earthsight</a> and <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a> <br>Footage and imagery:<a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener"> Earthsight</a>, <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a> and <a href="https://mightyearth.org/" target="_blank" rel="noopener">Mighty Earth </a><br>Cover illustration: <a href="https://www.instagram.com/alicekmccall/" target="_blank" rel="noopener">Alice McCall</a> <br></p>

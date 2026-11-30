@@ -65,7 +65,7 @@
 <p class="ts-xxsmall ta-center"><span class="c-black">Produsen RV Amerika masih mendorong deforestasi di Kalimantan</span></p>
 <p class="ts-smallest ta-center"><em>Off Track diterbitkan pada 30 November 2026</em></p>
 <div class="btn-row">
-<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Siaran Pers</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-siaran-pers-in.pdf" class="btn" target="_blank" rel="noopener">Siaran Pers</a></p>
 <p class="btn-wrap"><a href="/mockups/off-track/assets/pdf/off-track-id.pdf" class="btn" target="_blank" rel="noopener">Versi PDF</a></p>
 </div>
 <hr class="divider">
@@ -575,7 +575,7 @@
 <div class="btn-row">
 <p class="btn-wrap"><a href="https://www.earthsight.org.uk/off-track-responses" class="btn" target="_blank" rel="noopener">Tanggapan perusahaan</a></p>
 <p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2722" class="btn" target="_blank" rel="noopener">Referensi</a></p>
-<p class="btn-wrap"><a href="https://www.earthsight.org.uk/news/off-track-press" class="btn" target="_blank" rel="noopener">Siaran pers</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-siaran-pers-in.pdf" class="btn" target="_blank" rel="noopener">Siaran pers</a></p>
 </div>
 <p class="ts-xxsmall"><strong>Kredit</strong></p>
 <p>Riset: <a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener">Earthsight</a> dan <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a><br>Rekaman dan gambar: <a href="https://www.earthsight.org.uk/" target="_blank" rel="noopener">Earthsight</a>, <a href="https://auriga.or.id/" target="_blank" rel="noopener">Auriga Nusantara</a>, dan <a href="https://mightyearth.org/" target="_blank" rel="noopener">Mighty Earth</a><br>Ilustrasi sampul: <a href="https://www.instagram.com/alicekmccall/" target="_blank" rel="noopener">Alice McCall</a></p>
