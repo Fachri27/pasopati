@@ -4,10 +4,12 @@
      ke 1200x675 supaya diterima WhatsApp dkk. --}}
 @php
     $otLocale = app()->getLocale();
-    $otTitle = 'OFF TRACK';
+    $otTitle = $otLocale === 'id'
+        ? 'OFF TRACK: Industri kendaraan rekreasi Amerika masih memicu deforestasi'
+        : 'OFF TRACK: American RV makers still driving deforestation in Borneo';
     $otDescription = $otLocale === 'id'
-        ? 'Produsen RV Amerika masih mendorong deforestasi di Kalimantan'
-        : 'American RV makers still driving deforestation in Borneo';
+        ? 'Kayu lapis meranti yang diekspor ke Amerika Serikat sejumlah besar bersumber dari atau terhubung pada area-area pembabatan hutan alam di Kalimantan. SVLK tak semestinya diberikan pada produk kayu yang bersumber dari atau terkait dengan deforestasi.'
+        : 'New investigation reveals depth of recreational vehicle industry’s ties to deforestation in Borneo, as well as links to illegal logging. Pressure mounts on industry as eight members of Congress call on RV makers to cut deforestation-linked wood from their supply chains.';
     $otUrl = route('off-track', ['locale' => $otLocale]);
     $otImage = asset('mockups/off-track/assets/img/earthsight-offtrack-og-id.jpg');
     $otImageAlt = 'Ilustrasi sampul Off Track: sebuah RV di antara hutan hujan dan lahan gundul.';

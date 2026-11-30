@@ -9,7 +9,7 @@
         </time>
 
         <!-- CARD -->
-        <article class="group bg-[#e3061c] shadow-sm hover:shadow-xl flex flex-col min-h-[28rem]">
+        <article class="group bg-[#e3061c] shadow-sm hover:shadow-xl flex flex-col flex-1 min-h-[28rem]">
 
             <!-- GAMBAR -->
             <div class="overflow-hidden aspect-[16/9]">

@@ -3,7 +3,7 @@
     <time class="text-xs text-gray-500">
         {{ \Carbon\Carbon::parse($page->published_at)->translatedFormat('d F Y') }}
     </time>
-    <article class="group bg-[#e3061c] shadow-sm hover:shadow-xl flex flex-col min-h-[28rem]">
+    <article class="group bg-[#e3061c] shadow-sm hover:shadow-xl flex flex-col flex-1 min-h-[28rem]">
         <div class="overflow-hidden aspect-[16/9]">
             @if ($page->card_image_url || $page->featured_image)
             <img src="{{ $page->card_image_url ?: asset('storage/' . $page->featured_image) }}"
