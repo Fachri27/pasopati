@@ -116,9 +116,13 @@ class PageController extends Controller
             ->orderByDesc('created_at')
             ->first();
 
-        // Ambil semua page dengan type ngopini
+        // Ambil semua page dengan type ngopini.
+        // Terjemahan bahasa aktif diurutkan lebih dulu, dengan bahasa Indonesia
+        // sebagai cadangan: artikel yang belum diterjemahkan tetap tampil
+        // (judul Indonesia) alih-alih menggagalkan beranda.
         $ngopini = Page::with(['translations' => function ($q) use ($locale) {
-            $q->where('locale', $locale);
+            $q->whereIn('locale', [$locale, 'id'])
+                ->orderByRaw('case when locale = ? then 0 else 1 end', [$locale]);
         }])
             ->where('page_type', 'ngopini')
             ->where('status', 'active')

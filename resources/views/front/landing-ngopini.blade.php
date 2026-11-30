@@ -59,10 +59,10 @@
             <div class="text-center space-y-3">
                 <a href="{{ route('ngopini-show', ['locale' => app()->getLocale(), 'slug' => $mainNgopini->slug]) }}"
                     class="font-bold text-xl md:text-2xl text-[#212631] hover:text-[#d50c2e] transition leading-snug block font-sans">
-                    {{ $translation->title }}
+                    {{ $translation?->title ?? '' }}
                 </a>
                 <p class="text-gray-600 text-sm md:text-base leading-snug font-open">
-                    {!! $translation->excerpt ?? '' !!}
+                    {!! $translation?->excerpt ?? '' !!}
                 </p>
             </div>
             @else
