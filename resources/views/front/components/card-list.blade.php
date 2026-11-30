@@ -10,8 +10,10 @@
         $displayPages = $allPages->slice($offset);
     }
 
-    // Offset global untuk JS (dipakai hanya jika infinite scroll aktif)
-    $initialOffset = $offset + $displayPages->count();
+    // Offset global untuk JS (dipakai hanya jika infinite scroll aktif).
+    // Kartu laporan statis (mis. Off Track) bukan baris tabel pages, jadi
+    // tidak ikut dihitung: "muat lagi" meng-offset kueri artikel CMS saja.
+    $initialOffset = $offset + $displayPages->count() - ($staticCardCount ?? 0);
 @endphp
 
 <div @if($infinite) id="card-list" @endif

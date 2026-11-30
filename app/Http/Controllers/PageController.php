@@ -4,10 +4,49 @@ namespace App\Http\Controllers;
 
 use App\Models\Fellowship;
 use App\Models\Page;
+use App\Models\PageTranslation;
+use Carbon\Carbon;
 use Illuminate\Http\Request;
+use Illuminate\Support\Collection;
 
 class PageController extends Controller
 {
+    /**
+     * Kartu beranda untuk laporan statis yang bukan artikel CMS.
+     *
+     * Off Track adalah halaman statis (resources/views/off-track*.blade.php),
+     * jadi tidak punya baris di tabel pages. Supaya tetap muncul di deretan
+     * kartu beranda, ia diwakili model Page yang tidak disimpan: kartunya
+     * dirender oleh komponen yang sama, dan tautannya (/{locale}/expose/off-track)
+     * jatuh ke rute statis yang didaftarkan sebelum catch-all artikel.
+     *
+     * @return Collection<int, Page>
+     */
+    private function staticCards(string $locale): Collection
+    {
+        $isId = $locale === 'id';
+
+        $offTrack = (new Page)->forceFill([
+            'slug' => 'off-track',
+            'page_type' => 'expose',
+            'status' => 'active',
+            'published_at' => '2026-11-30 12:01:00',
+            // Bukan berkas di storage/, jadi kartu memakai URL ini apa adanya.
+            'card_image_url' => asset('mockups/off-track/assets/img/earthsight-offtrack-og-id.jpg'),
+        ]);
+        $offTrack->setRelation('translations', collect([
+            (new PageTranslation)->forceFill([
+                'locale' => $locale,
+                'title' => 'OFF TRACK',
+                'excerpt' => $isId
+                    ? 'Produsen RV Amerika masih mendorong deforestasi di Kalimantan'
+                    : 'American RV makers still driving deforestation in Borneo',
+            ]),
+        ]));
+
+        return collect([$offTrack]);
+    }
+
     public function loadMoreArticles(Request $request)
     {
         $offset = (int) $request->input('offset', 0);
@@ -56,6 +95,19 @@ class PageController extends Controller
             ->take(12) // batasi awal supaya halaman pertama tidak berat
             ->get();
 
+        // Laporan statis ikut diurutkan menurut tanggal terbit seperti artikel
+        // lain. Jumlah yang lolos ke 12 kartu pertama dikirim ke view supaya
+        // offset "muat lagi" tetap menghitung artikel CMS saja.
+        $staticCardCount = 0;
+        if (! $search) {
+            $pages = $this->staticCards($locale)
+                ->concat($pages)
+                ->sortByDesc(fn ($page) => Carbon::parse($page->published_at)->getTimestamp())
+                ->take(12)
+                ->values();
+            $staticCardCount = $pages->filter(fn ($page) => ! $page->exists)->count();
+        }
+
         $fellowship = Fellowship::with(['translations' => function ($q) use ($locale) {
             $q->where('locale', $locale);
         }])
@@ -95,7 +147,7 @@ class PageController extends Controller
 
         // function untuk searc
 
-        return view('front.home', compact('pages', 'mainNgopini', 'otherNgopini', 'search', 'fellowship', 'locale'));
+        return view('front.home', compact('pages', 'mainNgopini', 'otherNgopini', 'search', 'fellowship', 'locale', 'staticCardCount'));
     }
 
     public function preview($locale = null, $page_type = null, $slug = null)

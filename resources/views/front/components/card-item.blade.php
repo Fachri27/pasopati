@@ -5,8 +5,8 @@
     </time>
     <article class="group bg-[#e3061c] shadow-sm hover:shadow-xl flex flex-col min-h-[28rem]">
         <div class="overflow-hidden aspect-[16/9]">
-            @if ($page->featured_image)
-            <img src="{{ asset('storage/'. $page->featured_image) }}"
+            @if ($page->card_image_url || $page->featured_image)
+            <img src="{{ $page->card_image_url ?: asset('storage/' . $page->featured_image) }}"
                 alt="{{ $page->translations->first()->title ?? '' }}"
                 class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
             @else
