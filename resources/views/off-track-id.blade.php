@@ -65,7 +65,7 @@
 <p class="ts-smallest ta-center"><em>Off Track diterbitkan pada 30 November 2026</em></p>
 <div class="btn-row">
 <p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-siaran-pers-in.pdf" class="btn" target="_blank" rel="noopener">Siaran Pers</a></p>
-<p class="btn-wrap"><a href="/mockups/off-track/assets/pdf/off-track-id.pdf" class="btn" target="_blank" rel="noopener">Versi PDF</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/00-off-track-2026-laporan-in.pdf" class="btn" target="_blank" rel="noopener">Versi PDF</a></p>
 </div>
 <hr class="divider">
 <p class="ts-small ta-center"><strong>Temuan Kunci</strong></p>

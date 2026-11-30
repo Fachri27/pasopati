@@ -64,7 +64,7 @@
 <p class="ts-smallest ta-center"><em>Off Track was published on 30</em><sup><em>th</em></sup><em> November 2026</em></p>
 <div class="btn-row">
 <p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/01-off-track-2026-press-release-en.pdf" class="btn" target="_blank" rel="noopener">Read the press release</a></p>
-<p class="btn-wrap"><a href="https://www.earthsight.org.uk/media/download/2723" class="btn" target="_blank" rel="noopener">PDF version</a></p>
+<p class="btn-wrap"><a href="https://auriga.or.id/resource/reference/00-off-track-2026-report-en.pdf" class="btn" target="_blank" rel="noopener">PDF version</a></p>
 </div>
 <hr class="divider">
 <p class="ts-small ta-center"><strong>Key Findings</strong></p>
